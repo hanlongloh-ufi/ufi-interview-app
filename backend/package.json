@@ -1,0 +1,21 @@
+{
+  "name": "backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "serve:api:local": "node src/server.ts",
+    "serve:api:local:watch": "node --watch src/server.ts",
+    "build": "tsc",
+    "challenge:create-base": "node src/coding-challenges/create-base.ts",
+    "challenge:data-transformation": "node src/coding-challenges/data-transformation.ts",
+    "challenge:palindrome": "node src/coding-challenges/palindrome.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^7.0.2"
+  }
+}
